@@ -1,0 +1,34 @@
+{
+  "name": "decentralized-weather-oracle-subgraph",
+  "version": "1.0.0",
+  "description": "Decentralized Weather Data Oracle using Chainlink Any API and Historical Subgraph using The Graph Protocol",
+  "main": "scripts/deploy.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "request:local": "hardhat run scripts/request-weather.js --network localhost"
+  },
+  "keywords": [
+    "solidity",
+    "chainlink",
+    "subgraph",
+    "ethereum",
+    "oracle",
+    "hardhat",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^0.8.0",
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.3.1"
+  }
+}

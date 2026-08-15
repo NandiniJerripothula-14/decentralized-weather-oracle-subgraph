@@ -1,0 +1,54 @@
+[
+  {
+    "inputs": [
+      { "internalType": "address", "name": "_link", "type": "address" },
+      { "internalType": "address", "name": "_oracle", "type": "address" },
+      { "internalType": "bytes32", "name": "_jobId", "type": "bytes32" }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "constructor"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "internalType": "bytes32", "name": "requestId", "type": "bytes32" },
+      { "indexed": false, "internalType": "string", "name": "city", "type": "string" },
+      { "indexed": true, "internalType": "address", "name": "requester", "type": "address" }
+    ],
+    "name": "WeatherRequested",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      { "indexed": true, "internalType": "bytes32", "name": "requestId", "type": "bytes32" },
+      { "indexed": false, "internalType": "string", "name": "city", "type": "string" },
+      { "indexed": false, "internalType": "int256", "name": "temperature", "type": "int256" },
+      { "indexed": false, "internalType": "string", "name": "description", "type": "string" },
+      { "indexed": false, "internalType": "uint256", "name": "timestamp", "type": "uint256" }
+    ],
+    "name": "WeatherReported",
+    "type": "event"
+  },
+  {
+    "inputs": [
+      { "internalType": "string", "name": "_city", "type": "string" }
+    ],
+    "name": "requestWeather",
+    "outputs": [
+      { "internalType": "bytes32", "name": "requestId", "type": "bytes32" }
+    ],
+    "stateMutability": "payable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      { "internalType": "bytes32", "name": "_requestId", "type": "bytes32" },
+      { "internalType": "string", "name": "_weatherData", "type": "string" }
+    ],
+    "name": "fulfill",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]

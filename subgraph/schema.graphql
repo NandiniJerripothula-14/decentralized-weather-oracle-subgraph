@@ -1,0 +1,15 @@
+type WeatherReport @entity(immutable: true) {
+  id: Bytes! # requestId
+  city: String!
+  temperature: Int!
+  description: String!
+  timestamp: BigInt!
+  requester: Bytes! # Address of the user who made the request
+}
+
+type WeatherRequest @entity(immutable: true) {
+  id: Bytes! # requestId
+  city: String!
+  requester: Bytes!
+  timestamp: BigInt!
+}

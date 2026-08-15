@@ -1,0 +1,17 @@
+{
+  "name": "weather-oracle-subgraph",
+  "version": "1.0.0",
+  "description": "The Graph Subgraph for indexing Decentralized Weather Oracle reports",
+  "scripts": {
+    "codegen": "graph codegen",
+    "build": "graph build",
+    "deploy": "graph deploy --node https://api.thegraph.com/deploy/ weather-oracle-subgraph",
+    "create-local": "graph create --node http://localhost:8020/ weather-oracle-subgraph",
+    "remove-local": "graph remove --node http://localhost:8020/ weather-oracle-subgraph",
+    "deploy-local": "graph deploy --node http://localhost:8020/ --ipfs http://localhost:5001 weather-oracle-subgraph"
+  },
+  "devDependencies": {
+    "@graphprotocol/graph-cli": "^0.60.0",
+    "@graphprotocol/graph-ts": "^0.31.0"
+  }
+}

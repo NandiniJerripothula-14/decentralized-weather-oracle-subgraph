@@ -1,0 +1,13 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+coverage.json
+typechain/
+typechain-types/
+.env
+deployment-output.json
+frontend/node_modules/
+frontend/dist/
+subgraph/build/
+subgraph/generated/
